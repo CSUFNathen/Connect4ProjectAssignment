@@ -1,0 +1,6 @@
+agent,opponent,games,wins,draws,losses,win_rate,ci_95,avg_ms_per_move,avg_nodes_per_move
+Our AI (depth 4),Random player,100,100,0,0,1.0,0.96-1.00,45.4,719
+Our AI (depth 4),Rule-based player,100,93,7,0,0.93,0.86-0.97,32.9,523
+Our AI (depth 4),Simple-eval AI (depth 4),100,51,12,37,0.51,0.41-0.61,26.0,429
+Our AI (depth 4),Our AI (depth 2),100,55,14,31,0.55,0.45-0.64,30.0,507
+Our AI (depth 6),Our AI (depth 4),100,37,26,37,0.37,0.28-0.47,271.9,4437
